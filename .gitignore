@@ -1,0 +1,9 @@
+# Esta regla es importante para que Git pueda entrar en las carpetas
+!*/
+
+# Excepciones: NO ignores archivos .ipynb en la raíz del proyecto
+!*.ipynb
+
+# Excepciones: NO ignores archivos .ipynb en CUALQUIER subdirectorio
+# El '**/' significa "cero o más subdirectorios"
+!**/!.ipynb
